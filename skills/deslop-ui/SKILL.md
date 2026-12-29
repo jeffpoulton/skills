@@ -73,4 +73,4 @@ If the project's own design rules conflict with these, follow the project.
 - For a large redesign, draw about 3 structurally different options in a design tool (Paper, Figma, Subframe) if one is available, then wait for a choice before coding.
 - If there are any helpful design MCPs installed, then use those to do product research.
 - Critique your own screen, then delete more, before showing it.
-- When removing UI, clean up any obsolete plumbing and zombie code.
+- When removing UI, clean up any obsolete plumbing, unused elements, and zombie code.
